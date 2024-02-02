@@ -19,13 +19,13 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 }
 ```
 
-## Banner : 
+## Banner
 * Follow steps defined here ( https://developers.google.com/admob/unity/banner)
 
-## Interstitial : 
+## Interstitial
 * Follow steps defined here ( https://developers.google.com/admob/unity/interstitial)
 
-## Rewarded : 
+## Rewarded
 * Follow steps defined here (https://developers.google.com/admob/unity/rewarded)
 
 ## Android Configuration for successful build : 
@@ -45,10 +45,10 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 
 ![9999](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/78f9c632-75bc-439a-8aa3-9c8d73d83983)
 
-## HyBid Integration : 
+### HyBid Integration : 
 * Once admob unity package is successfully imported and you do not have any errors ,so you are in the right place now .If you have any errors ,please resolve it before resuming
 
-### Steps : 
+# Steps : 
 * Navigate to project tab in your unity editor like below
 ![555](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/4f624a9c-e0ca-4f8e-b968-8680cfbc8eb9)
 * Navigate to Assets -> GoogleMobileAds -> Editor -> GoogleUmpDependencies.xml ... it should open in Visual studio Editor like this 
