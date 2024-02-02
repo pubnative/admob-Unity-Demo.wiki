@@ -28,7 +28,7 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 # Rewarded
 * Follow steps defined here (https://developers.google.com/admob/unity/rewarded)
 
-# Android Configuration for successful build : 
+# Android Configuration for successful build
 * Go To File -> Build Settings -> Choose Android -> Player Settings -> Player ... like Below
 ![111](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e13a12e3-2938-4db9-82ce-80fb8f04ec7a)
 ![2222](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e4858567-4c11-46ef-9f1c-a89080334bdd)
@@ -83,7 +83,7 @@ Steps
 * Check step : Navigate to Assets -> Plugins -> Android -> mainTemplate.gradle ... you should find HyBid SDK and Admob adapter added there 
 * If you come to this step ,then all the integrations are done now and you can move to design part .
 
-## Design : 
+## Design
 If you are familiar with unity you can skip this part and create your own panel and attach scripts like normal way
 # steps
 * Create PanelContainer and you adjust with width and height with whatever values you like (it will act as a parent for all buttons created later)
@@ -93,7 +93,7 @@ If you are familiar with unity you can skip this part and create your own panel 
 Previously you already created Banner ,interstitial and rewarded scripts as followed in admob quick start guide
 * Attach script to each relevant button using Add Component in right panel
 
-## Build Android APK : 
+## Build Android APK
 When you come to this step ,it should the final step of integration HyBid SDK with unity admob adapters 
 * Navigate to File -> Build Settings -> Android -> Switch Platform ( if current platform is not Android)
 * Navigate to Build -> Clean Build like Below
