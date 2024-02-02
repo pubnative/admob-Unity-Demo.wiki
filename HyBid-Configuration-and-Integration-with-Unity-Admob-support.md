@@ -41,7 +41,8 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 # After doing the last configurations ,close Player Settings window and back to the window below
 ![4444](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e332ead9-4781-46f8-8424-3c41bd983949)
 * choose Android -> Switch Platform -> Wait until resolving all dependencies and then close this window
-# To avoid popular unity issue ,navigate to Unity -> Settings -> External Tools ... uncheck all checkboxes under Android like below but keep the values themselves like below 
+
+* To avoid popular unity issue ,navigate to Unity -> Settings -> External Tools ... uncheck all checkboxes under Android like below but keep the values themselves like below 
 
 ![9999](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/78f9c632-75bc-439a-8aa3-9c8d73d83983)
 
