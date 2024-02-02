@@ -1,8 +1,8 @@
-# Prerequisites
+## Prerequisites
 * Admob dashboard application : (https://support.google.com/admob/answer/7356219?visit_id=638424684954239459-2748398997&rd=1)
 * Unity Hub (preferably latest version) : https://store.unity.com/download?check_logged_in=1
 
-# Steps
+## Steps
 * Follow steps defined in admob dashboard quick start (https://developers.google.com/admob/unity/quick-start) to integrate admob with all its files contained in its unity package(https://github.com/googleads/googleads-mobile-unity/releases/tag/v8.7.0)
 
 Note : You can ignore the below C# initialisation script part about admob because it will be initialised later with each ad type
@@ -19,13 +19,13 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 }
 ```
 
-## Banner
+# Banner
 * Follow steps defined here ( https://developers.google.com/admob/unity/banner)
 
-## Interstitial
+# Interstitial
 * Follow steps defined here ( https://developers.google.com/admob/unity/interstitial)
 
-## Rewarded
+# Rewarded
 * Follow steps defined here (https://developers.google.com/admob/unity/rewarded)
 
 ## Android Configuration for successful build : 
@@ -45,7 +45,7 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 
 ![9999](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/78f9c632-75bc-439a-8aa3-9c8d73d83983)
 
-### HyBid Integration : 
+## HyBid Integration : 
 * Once admob unity package is successfully imported and you do not have any errors ,so you are in the right place now .If you have any errors ,please resolve it before resuming
 
 # Steps : 
@@ -85,7 +85,7 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 
 ## Design : 
 If you are familiar with unity you can skip this part and create your own panel and attach scripts like normal way
-### steps
+# steps
 * Create PanelContainer and you adjust with width and height with whatever values you like (it will act as a parent for all buttons created later)
 * Add Button Text Mesh pro and call it Banner
 * Add Button Text Mesh pro and call it Interstitial
