@@ -86,7 +86,7 @@ Steps
 
 # Design
 If you are familiar with unity you can skip this part and create your own panel and attach scripts like normal way
-# steps
+steps
 * Create PanelContainer and you adjust with width and height with whatever values you like (it will act as a parent for all buttons created later)
 * Add Button Text Mesh pro and call it Banner
 * Add Button Text Mesh pro and call it Interstitial
