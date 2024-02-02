@@ -28,7 +28,7 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 # Rewarded
 * Follow steps defined here (https://developers.google.com/admob/unity/rewarded)
 
-## Android Configuration for successful build : 
+# Android Configuration for successful build : 
 * Go To File -> Build Settings -> Choose Android -> Player Settings -> Player ... like Below
 ![111](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e13a12e3-2938-4db9-82ce-80fb8f04ec7a)
 ![2222](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e4858567-4c11-46ef-9f1c-a89080334bdd)
@@ -38,22 +38,22 @@ public class GoogleMobileAdsDemoScript : MonoBehaviour
 * Change package name with the same package name defined in admob dashboard application to prevent conflicts or no fill ads
 * Change Scripting Backend to IL2CPP and check ARMv7 and ARM64 checkboxes
 * In Build Section ,check Custom Main Gradle Template ,Custom Gradle Properties Template and Custom Gradle Settings Template 
-## After doing the last configurations ,close Player Settings window and back to the window below
+# After doing the last configurations ,close Player Settings window and back to the window below
 ![4444](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/e332ead9-4781-46f8-8424-3c41bd983949)
 * choose Android -> Switch Platform -> Wait until resolving all dependencies and then close this window
-## To avoid popular unity issue ,navigate to Unity -> Settings -> External Tools ... uncheck all checkboxes under Android like below but keep the values themselves like below 
+# To avoid popular unity issue ,navigate to Unity -> Settings -> External Tools ... uncheck all checkboxes under Android like below but keep the values themselves like below 
 
 ![9999](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/78f9c632-75bc-439a-8aa3-9c8d73d83983)
 
-## HyBid Integration : 
+## HyBid Integration
 * Once admob unity package is successfully imported and you do not have any errors ,so you are in the right place now .If you have any errors ,please resolve it before resuming
 
-# Steps : 
+Steps 
 * Navigate to project tab in your unity editor like below
 ![555](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/4f624a9c-e0ca-4f8e-b968-8680cfbc8eb9)
 * Navigate to Assets -> GoogleMobileAds -> Editor -> GoogleUmpDependencies.xml ... it should open in Visual studio Editor like this 
 ![6666](https://github.com/pubnative/admob-Unity-Demo/assets/62501003/8da48501-a1ef-44fd-8dea-e089f07defb2)
-* replace the whole file with the code below : 
+* replace the whole file with the code below
 ```
 <dependencies>
   <androidPackages>
